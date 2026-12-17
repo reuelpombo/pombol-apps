@@ -1,5 +1,4 @@
-
-# 🚀 POMB7X Automação
+# 🚀 POMBOL Aplicativos Inteligentes
 
 **Tecnologia, inovação e soluções digitais para o seu negócio.**
 
@@ -12,24 +11,24 @@
 ---
 
 <p align="center">
-    <img src="img/pomb7x.automacao.webp" alt="POMB7X Automação" width="500">
+    <img src="img/fotologotipo.jpeg" alt="POMBOL Aplicativos Inteligentes" width="500">
 </p>
 
 ---
 
 ## 📌 Sobre o projeto
 
-A **POMB7X Automação** é uma iniciativa voltada ao desenvolvimento de soluções tecnológicas para pequenos negócios, comércios, prestadores de serviços e empresas.
+A **POMBOL Aplicativos Inteligentes** é uma iniciativa voltada ao desenvolvimento de soluções tecnológicas para pequenos negócios, comércios, prestadores de serviços e empresas.
 
 Este projeto consiste em uma landing page institucional, desenvolvida para apresentar os serviços da marca, fortalecer sua presença digital e facilitar a comunicação com potenciais clientes.
 
-A aplicação apresenta uma identidade visual moderna, tecnológica e industrial, utilizando tons de grafite escuro, azul metálico, laranja vibrante e branco prateado.
+A aplicação apresenta uma identidade visual moderna, tecnológica e escura, combinando fundo preto/escuro com detalhes em azul metálico, laranja vibrante e branco prateado.
 
 A interface foi desenvolvida com foco em desempenho, responsividade, acessibilidade e experiência do usuário.
 
 ## 🎯 Objetivos
 
-- Apresentar os serviços da POMB7X Automação.
+- Apresentar os serviços da POMBOL Aplicativos Inteligentes.
 - Fortalecer a presença digital da marca.
 - Facilitar o contato entre clientes e empresa.
 - Desenvolver soluções tecnológicas para pequenos negócios.
@@ -66,15 +65,15 @@ A interface foi desenvolvida com foco em desempenho, responsividade, acessibilid
 
 ## 🎨 Identidade visual
 
-A identidade visual da POMB7X Automação foi desenvolvida para transmitir tecnologia, inovação, confiança e eficiência.
+A identidade visual da POMBOL Aplicativos Inteligentes foi desenvolvida para transmitir tecnologia, inovação, confiança e eficiência.
 
 | Cor | Código hexadecimal | Aplicação |
 |---|---|---|
-| Grafite escuro | #141D22 | Fundo principal |
-| Cinza azulado | #202C36 | Cards e superfícies |
+| Preto escuro | #050608 | Fundo principal |
+| Grafite escuro | #0B0E13 | Cards e superfícies |
 | Azul metálico | #24649A | Identidade tecnológica |
 | Azul brilhante | #4D9BD6 | Elementos visuais |
-| Laranja industrial | #FF7900 | Botões e destaques |
+| Laranja vibrante | #FF7900 | Botões e destaques |
 | Branco prateado | #E4EBF0 | Títulos e textos |
 
 ### Tipografia
@@ -95,10 +94,10 @@ A identidade visual da POMB7X Automação foi desenvolvida para transmitir tecno
 ## 📂 Estrutura do projeto
 
 ```text
-POMB7X-AUTOMACAO/
+projetopomb/
 │
 ├── img/
-│   └── pomb7x.automacao.webp
+│   └── fotologotipo.jpeg
 │
 ├── index.html
 ├── style.css
@@ -119,7 +118,7 @@ A interface utiliza CSS Grid, Flexbox e Media Queries para adaptar os elementos 
 
 ## 💬 Integração com WhatsApp
 
-O projeto possui integração direta com o WhatsApp, permitindo que potenciais clientes iniciem uma conversa com a POMB7X Automação por meio de uma mensagem previamente configurada.
+O projeto possui integração direta com o WhatsApp, permitindo que potenciais clientes iniciem uma conversa com a POMBOL Aplicativos Inteligentes por meio de uma mensagem previamente configurada.
 
 A integração é realizada utilizando JavaScript e a URL de comunicação do WhatsApp.
 
@@ -152,7 +151,7 @@ Desenvolvimento de sistemas, aplicações web, automação comercial e soluçõe
 
 ## 🏢 Empresa
 
-**POMB7X Automação**
+**POMBOL Aplicativos Inteligentes**
 
 Tecnologia, inovação e soluções digitais para o seu negócio.
 
@@ -160,5 +159,5 @@ Desde 2026.
 
 ---
 https://pombautomacao.pages.dev/
-© 2026 POMB7X Automação. Todos os direitos reservados.
+© 2026 POMBOL Aplicativos Inteligentes. Todos os direitos reservados.
 

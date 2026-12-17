@@ -1,15 +1,13 @@
-
-
 /* =========================================
-   POMB7X AUTOMAÇÃO
-   IDENTIDADE VISUAL - AZUL, LARANJA E GRAFITE
+   POMBOL APLICATIVOS INTELIGENTES
+   IDENTIDADE VISUAL - PRETO ESCURO, AZUL E LARANJA
    ========================================= */
 
 :root {
-    --bg-black: #141d22;
-    --bg-card: #202c36;
-    --bg-header: #11191f;
-    --bg-secondary: #263744;
+    --bg-black: #050608;
+    --bg-card: #0b0e13;
+    --bg-header: #040507;
+    --bg-secondary: #10151c;
 
     --blue-primary: #24649a;
     --blue-bright: #4d9bd6;
@@ -24,9 +22,9 @@
     --text-secondary: #a8bbcb;
     --text-white: #ffffff;
 
-    --blue-glow: rgba(36, 100, 154, 0.35);
-    --orange-glow: rgba(255, 121, 0, 0.30);
-    --border-blue: rgba(77, 155, 214, 0.25);
+    --blue-glow: rgba(36, 100, 154, 0.14);
+    --orange-glow: rgba(255, 121, 0, 0.28);
+    --border-blue: rgba(255, 255, 255, 0.08);
 
     --font-display: 'Orbitron', sans-serif;
     --font-body: 'Inter', sans-serif;
@@ -36,7 +34,9 @@
    RESET E BASE
    ========================================= */
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -55,34 +55,22 @@ body {
     flex-direction: column;
     overflow-x: hidden;
 
-    /* Grade tecnológica com iluminação azul */
-
+    /* Fundo preto/escuro discreto sem lavagem azulada */
     background-image:
         radial-gradient(
-            circle at 75% 45%,
-            rgba(36, 100, 154, 0.18) 0%,
+            circle at 78% 45%,
+            rgba(36, 100, 154, 0.05) 0%,
             transparent 55%
         ),
         radial-gradient(
-            circle at 10% 90%,
-            rgba(255, 121, 0, 0.05) 0%,
-            transparent 40%
-        ),
-        linear-gradient(
-            rgba(77, 155, 214, 0.035) 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            90deg,
-            rgba(77, 155, 214, 0.035) 1px,
-            transparent 1px
+            circle at 12% 90%,
+            rgba(255, 121, 0, 0.03) 0%,
+            transparent 45%
         );
 
     background-size:
         100% 100%,
-        100% 100%,
-        42px 42px,
-        42px 42px;
+        100% 100%;
 }
 
 ::selection {
@@ -105,14 +93,14 @@ body {
     width: 100%;
     padding: 12px 0;
     border-bottom: 1px solid var(--border-blue);
-    background-color: rgba(17, 25, 31, 0.95);
+    background-color: rgba(5, 6, 8, 0.94);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     position: sticky;
     top: 0;
     z-index: 100;
 
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.20);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
 }
 
 .header-content {
@@ -130,10 +118,11 @@ body {
 }
 
 .logo-img {
-    height: 85px;
+    height: 78px;
     width: auto;
     max-width: 100%;
     object-fit: contain;
+    border-radius: 6px;
     transition: transform 0.25s ease;
 }
 
@@ -168,7 +157,7 @@ body {
         #ff9b32 100%
     );
 
-    color: #141d22;
+    color: #050608;
     text-decoration: none;
     font-weight: 800;
 
@@ -177,7 +166,7 @@ body {
 
     box-shadow:
         0 0 20px var(--orange-glow),
-        0 4px 12px rgba(0, 0, 0, 0.25);
+        0 4px 12px rgba(0, 0, 0, 0.45);
 
     transition: all 0.25s ease;
     cursor: pointer;
@@ -192,7 +181,7 @@ body {
 
     box-shadow:
         0 0 30px rgba(255, 121, 0, 0.45),
-        0 6px 18px rgba(0, 0, 0, 0.30);
+        0 6px 18px rgba(0, 0, 0, 0.55);
 
     transform: translateY(-2px);
 }
@@ -293,7 +282,7 @@ body {
     text-transform: uppercase;
 
     text-shadow:
-        0 4px 12px rgba(0, 0, 0, 0.25);
+        0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
 .hero-title .highlight {
@@ -337,8 +326,9 @@ body {
     color: var(--blue-light);
 }
 
-.features-inline svg {
-    color: var(--orange-primary);
+.features-inline .feature-item {
+    display: inline-flex;
+    align-items: center;
 }
 
 /* =========================================
@@ -353,7 +343,7 @@ body {
 
     box-shadow:
         0 0 40px var(--blue-glow),
-        0 16px 40px rgba(0, 0, 0, 0.30);
+        0 18px 44px rgba(0, 0, 0, 0.65);
 
     transition:
         border-color 0.3s ease,
@@ -361,11 +351,11 @@ body {
 }
 
 .brand-card:hover {
-    border-color: rgba(77, 155, 214, 0.50);
+    border-color: rgba(77, 155, 214, 0.32);
 
     box-shadow:
-        0 0 50px rgba(36, 100, 154, 0.40),
-        0 16px 40px rgba(0, 0, 0, 0.30);
+        0 0 50px rgba(36, 100, 154, 0.20),
+        0 18px 44px rgba(0, 0, 0, 0.7);
 }
 
 /* =========================================
@@ -375,8 +365,8 @@ body {
 .card-top-bar {
     background: linear-gradient(
         90deg,
-        #202c36,
-        #263744
+        #0b0e13,
+        #10151c
     );
 
     padding: 12px 16px;
@@ -428,8 +418,8 @@ body {
 
     background: radial-gradient(
         ellipse at center,
-        #26333e 0%,
-        #141d22 100%
+        #0d1117 0%,
+        #050608 100%
     );
 }
 
@@ -554,7 +544,7 @@ body {
     }
 
     .logo-img {
-        height: 64px;
+        height: 60px;
         max-width: 155px;
     }
 
@@ -641,4 +631,3 @@ body {
         transition: none !important;
     }
 }
-

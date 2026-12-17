@@ -1,8 +1,7 @@
-
 "use strict";
 
 /* =========================================
-   POMB7X AUTOMAÇÃO
+   POMBOL APLICATIVOS INTELIGENTES
    INTEGRAÇÃO COM WHATSAPP
    ========================================= */
 
@@ -18,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Mensagem automática de atendimento
 
-    const MENSAGEM_PADRAO = "Olá! Vim pelo site da POMB7X Automação e gostaria de saber mais sobre o sistema para o meu negócio.";
+    const MENSAGEM_PADRAO = "Olá! Vim pelo site da POMBOL Aplicativos Inteligentes e gostaria de saber mais sobre o sistema para o meu negócio.";
 
     // =========================================
     // SELEÇÃO DOS BOTÕES DE WHATSAPP
